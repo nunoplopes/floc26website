@@ -28,7 +28,13 @@ const Hero = () => {
           </Link>
           .
         </p>
-        <p className="mt-2 text-indigo-100">The location of FLoC 2030 will be announced soon.</p>
+        <p className="mt-2 text-indigo-100 max-w-2xl mx-auto">
+          Interested in hosting FLoC 2030? See the{" "}
+          <a href="/floc2030-cfh.pdf" className="underline font-semibold hover:text-white">
+            call for proposals to host
+          </a>{" "}
+          (deadline: 1 March 2027).
+        </p>
       </div>
     </section>
   );
